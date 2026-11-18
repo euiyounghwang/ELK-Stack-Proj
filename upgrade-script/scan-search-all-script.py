@@ -117,7 +117,7 @@ def work(es_source_client, index_name):
                             #  "gte": "now-600d/d",
                             #  "lte": "now-1d/d"
                             # "lte": "now"
-                            "gte": "now-3d/d",
+                            "gte": "now-10d/d",
                             "lte": "now-1h/h"
                             }
                         }
