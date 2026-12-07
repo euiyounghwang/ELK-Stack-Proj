@@ -118,6 +118,7 @@ def work(es_source_client, es_target_client, es_version, src_idx, dest_idx, inde
             scroll=scroll_time,
             size=batch_size,
             body=body
+            # preference="_primary"
         )
 
     # print(f'Current Size : {len(rs["hits"]["hits"])}')
